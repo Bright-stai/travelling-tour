@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <link rel="stylesheet" href="styles.css" />
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+  />
+  <body>
+    <nav>
+      <div class="nav_header">
+        <div class="nav_logo">
+          <a href="#" class="logo">Travel <span>Dream</span></a>
+        </div>
+        <div class="nav_menu_btn" id="menu-btn">
+          <i class="ri-menu-line"></i>
+        </div>
+      </div>
+      <ul class="nav_links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#service">Services</a></li>
+        <li><a href="#destination">Destination</a></li>
+        <li><a href="#package">Packages</a></li>
+        <li><a href="#client">Clients</a></li>
+      </ul>
+    </nav>
+
+    <header class="header" id="home">
+      <div class="section_container header_container">
+        <h1>TRAVELLER<br /><span>FOR LIFE</span></h1>
+        <p>Live your best moments</p>
+        <form action="/">
+          <div class="input_group">
+            <span><i class="ri-map-2-fill"></i></span>
+            <input type="text" placeholder="Where are you going?" />
+          </div>
+          <div class="input_group">
+            <span><i class="ri-map-pin-2-fill"></i></span>
+            <input type="text" placeholder="Location" />
+          </div>
+          <div class="input_group">
+            <span><i class="ri-list-ordered-2"></i></span>
+            <input type="text" placeholder="Tout type" />
+          </div>
+          <div class="input_group">
+            <button class="btn">Search</button>
+          </div>
+        </form>
+      </div>
+    </header>
+
+    <section class="section_container feature_container" id="service">
+      <div class="feature_card">
+        <img src="earth.jpg" alt="Feature" />
+        <div>
+          <h4>Best Destinations</h4>
+          <p>Discover the most breathtaking places around the world</p>
+        </div>
+      </div>
+      <div class="feature_card">
+        <img src="booking.png" alt="Feature" />
+        <div>
+          <h4>Best Price Guaranteed</h4>
+          <p>Unlock the best prices for your trips.</p>
+        </div>
+      </div>
+      <div class="feature_card">
+        <img src="price.jpg" alt="Feature" />
+        <div>
+          <h4>Instant Booking</h4>
+          <p>Reserve your dream getaway now</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="destination" id="destination">
+      <div class="section_container destination_container">
+        <h2 class="section_header">Top Destinations</h2>
+        <p class="section_description" style="color: black">
+          Find out what are the best destinations in the world
+        </p>
+        <div class="destination_grid">
+          <div class="destination_card">
+            <img src="imh/new york.jpg" alt="" />
+            <div class="destination_content">New York City</div>
+          </div>
+          <div class="destination_card">
+            <img src="imh/hong kong.jpg" alt="" />
+            <div class="destination_content">Hong Kong</div>
+          </div>
+          <div class="destination_card">
+            <img src="imh/Nigeria.jpg" alt="" />
+            <div class="destination_content">Nigeria</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="discount">
+      <div class="section_container discount_container">
+        <h2>
+          Get upto 40% discount<br /><span>by joining us before summer</span>
+        </h2>
+        <div class="discount_btn">
+          <button class="btn">Join Us</button>
+        </div>
+      </div>
+    </section>
+    <section class="section_container package_container" id="package">
+      <h2 class="section_header">Feature Packages</h2>
+      <p class="section_description" style="color: black">
+        We will help you find the trip that is perfect for you!
+      </p>
+      <div class="package_grid">
+        <div class="package_card">
+          <img src="imh/japan.jpg" alt="" />
+          <div class="package_card_details">
+            <h4>Japan City Tour</h4>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse,
+              corrupti!
+            </p>
+            <div>
+              <button class="btn">Book Now</button>
+              <h3>$110</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="package_card">
+          <img src="Canada.jpg" alt="" />
+          <div class="package_card_details">
+            <h4>Canada City Tour</h4>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse,
+              corrupti!
+            </p>
+            <div>
+              <button class="btn">Book Now</button>
+              <h3>$230</h3>
+            </div>
+          </div>
+        </div>
+
+        <div class="package_card">
+          <img src="new zealand.jpg" alt="" />
+          <div class="package_card_details">
+            <h4>Singapour City Tour</h4>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse,
+              corrupti!
+            </p>
+            <div>
+              <button class="btn">Book Now</button>
+              <h3>$420</h3>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="section_container client_container" id="client">
+      <h2 class="section_header">Client Review</h2>
+      <p class="section_decription">
+        We have many happy customers who booked holidays with us
+      </p>
+      <!-- Slider main container -->
+      <div class="swiper">
+        <!-- Additional required wrapper -->
+        <div class="swiper-wrapper">
+          <!-- Slides -->
+          <div class="swiper-slide">
+            <div class="client_card">
+              <img src="web clients/7.jpg" alt="client" />
+              <span><i class="ri-double-quotes-l"></i></span>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse,
+                corrupti!
+              </p>
+              <h4>Peter Den</h4>
+              <h5>Web Developer</h5>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="client_card">
+              <img src="web clients/6.jpg" alt="client" />
+              <span><i class="ri-double-quotes-l"></i></span>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse,
+                corrupti!
+              </p>
+              <h4>sins ore</h4>
+              <h5>Web Developer</h5>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="client_card">
+              <img src="web clients/8.jpg" alt="client" />
+              <span><i class="ri-double-quotes-l"></i></span>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse,
+                corrupti!
+              </p>
+              <h4>trany folk</h4>
+              <h5>Web Developer</h5>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="client_card">
+              <img src="web clients/11.jpg" alt="client" />
+              <span><i class="ri-double-quotes-l"></i></span>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse,
+                corrupti!
+              </p>
+              <h4>daure fore</h4>
+              <h5>Web Developer</h5>
+            </div>
+          </div>
+          <div class="swiper-slide">
+            <div class="client_card">
+              <img src="web clients/10.jpg" alt="client" />
+              <span><i class="ri-double-quotes-l"></i></span>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Esse,
+                corrupti!
+              </p>
+              <h4>Ete eset</h4>
+              <h5>Web Developer</h5>
+            </div>
+          </div>
+        </div>
+
+        <div class="swiper-pagination"></div>
+      </div>
+    </section>
+    <section class="subscribe">
+      <div class="section_container subscribe_container">
+        <h2>Subscribe to our newsletter for updates</h2>
+        <div>
+          <p>For the best recommentation of your. Please subscribe us.</p>
+          <form action="/">
+            <input type="text" placeholder="Enter Your Email Here" />
+            <button class="btn">SUBSCRIBE</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="section_container footer_container">
+        <div class="footer_col">
+          <div class="footer_logo">
+            <a href="#" class="logo">Travel <span>Dream</span></a>
+          </div>
+          <p>
+            Explore the worlds best destination, enjoy unbeatable price, and
+            book your perfect getaway instantly.
+          </p>
+          <h4>CONNECT WITH US</h4>
+          <ul class="footer_socials">
+            <li>
+              <a href="#"><i class="ri-twitter-fill"></i></a>
+            </li>
+            <li>
+              <a href="#"><i class="ri-google-fill"></i></a>
+            </li>
+            <li>
+              <a href="#"><i class="ri-linkedin-fill"></i></a>
+            </li>
+          </ul>
+        </div>
+        <div class="footer_col">
+          <h4>QUICK LINKS</h4>
+          <ul class="footer_links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Blogs</a></li>
+            <li><a href="#">Testimonials</a></li>
+            <li><a href="#">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="footer_col">
+          <h4>DESTINATIONS</h4>
+          <ul class="footer_links">
+            <li><a href="#">India</a></li>
+            <li><a href="#">Nigeria</a></li>
+            <li><a href="#">London</a></li>
+            <li><a href="#">Ghana</a></li>
+            <li><a href="#">Dubai</a></li>
+          </ul>
+        </div>
+        <div class="footer_col">
+          <h4>OUR ACTIVITIES</h4>
+          <ul class="footer_links">
+            <li><a href="#">Biking</a></li>
+            <li><a href="#">Trekking</a></li>
+            <li><a href="#">Peak Climbing</a></li>
+            <li><a href="#">Cultural Tour</a></li>
+            <li><a href="#">River Rafting</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer_bar">
+        Copyright @ 2024 Web Developer. All rights reserved.
+      </div>
+    </footer>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
